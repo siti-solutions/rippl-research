@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk 'END{print NR\" lines\"}' main.py)",
+      "Bash(awk '{ print length, NR }' main.py)",
+      "Bash(awk '{ print length\"\\\\t\"NR }' main.py)",
+      "Bash(sed 's/iVBOR.*$/[BLOB]/')",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('main.py'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('main.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('chrome_extractor.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(git rm *)"
+    ]
+  }
+}

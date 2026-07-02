@@ -1,0 +1,6 @@
+celery
+fastapi
+httpx
+playwright>=1.40.0
+redis
+uvicorn
